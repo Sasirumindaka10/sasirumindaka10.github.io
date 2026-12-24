@@ -53,7 +53,7 @@ h2{font-size:clamp(32px,4.6vw,50px)}p{margin:0;max-width:64ch}a{color:#9fd6ff}bu
 </style>
 <header id="top" class="hero band"><div class="in">
 <div><h1>Tejas G K</h1><p class="lead">Electronics engineer working on processors, computing inside memory, low-power and secure hardware, and the firmware that runs on it.</p>
-<div class="acts"><a class="btn hot" href="#projects">Browse projects</a><a class="btn" href="https://github.com/tejas-gkt">Code on GitHub</a></div>
+<div class="acts"><a class="btn hot" href="#projects">Browse projects</a><a class="btn" href="https://github.com/tejas-gkt">Code on GitHub</a><a class="btn res" hidden>Resume</a></div>
 <dl class="facts"><div><dt>projects with public code</dt><dd class="n">22</dd></div><div><dt>NPTEL Elite certificates</dt><dd class="n">4</dd></div><div><dt>rising star at ACL Digital</dt><dd class="n">2022–23</dd></div></dl></div>
 <div class="chip"><svg class="wires" id="wires" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
 <div class="die"><div class="plan" id="plan"></div><a class="peek" id="peek" href="#riscv"></a></div></div>
@@ -80,6 +80,18 @@ h2{font-size:clamp(32px,4.6vw,50px)}p{margin:0;max-width:64ch}a{color:#9fd6ff}bu
 <div class="none" id="none" hidden><p>No project matches that search.</p><button class="btn" id="reset" style="margin-top:14px">Show all projects</button></div></div></main>
 
 <style>
+.stu{background:linear-gradient(165deg,#1b4fd6,#0f3199)}.stu .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px 64px;align-items:center}
+.stu ol{list-style:none;margin:0;padding:0;display:grid;gap:16px}.stu li{background:#0a1f6b;border-radius:14px;padding:20px 24px}.stu li b{display:block;font-size:19px;line-height:1.3}.stu li small{display:block;font-size:15px;color:#d3e0ff;margin:6px 0 4px}
+@media(max-width:800px){.stu .in{grid-template-columns:minmax(0,1fr)}}
+dialog{border:0;padding:0;border-radius:14px;background:#07154c;color:#fff;width:min(1100px,94vw);max-height:92vh}dialog::backdrop{background:#030a2bd9}
+.dt{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 14px 12px 22px;position:sticky;top:0;background:#07154c}.dt b{line-height:1.3}.dt .btn{flex:none}dialog img{display:block;max-width:100%;max-height:calc(92vh - 76px);margin:auto}
+</style>
+<section id="sanjeevini" class="stu band"><div class="in"><div><h2>Sanjeevini</h2><p style="margin-top:14px;font-size:20px">A unique approach towards a medical repository. Tejas’s student project at S J C Institute of Technology, presented at two events in 2021.</p></div>
+<ol><li><b>5th National Level IEEE Project Competition</b><small>IEEE Student Branch, GSSS Institute of Engineering and Technology for Women, Mysuru, 26 June 2021</small><a class="v" href="certs/sanjeevini-ieee.jpg" data-t="Sanjeevini at the 5th National Level IEEE Project Competition">View certificate</a></li>
+<li><b>Recent Advances in Engineering Science, project exhibition</b><small>S J C Institute of Technology with the Karnataka Science and Technology Academy, 19 July 2021</small><a class="v" href="certs/sanjeevini-ksta.jpg" data-t="Sanjeevini at the Recent Advances in Engineering Science exhibition">View certificate</a></li></ol></div></section>
+<dialog id="dlg" aria-labelledby="dlgt"><div class="dt"><b id="dlgt"></b><button class="btn" id="dlgx">Close</button></div><img id="dlgi" alt=""></dialog>
+
+<style>
 .cert{background:var(--band)}.cert h3{font-size:26px;margin:52px 0 18px}.cert small{color:#d3e0ff;font-size:15px;display:block}
 .award{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 36px;margin-top:32px;padding:30px;border-radius:14px;background:#f1f6ff;color:#0a1f6b;align-items:center}
 .award .n{font-size:clamp(34px,4.6vw,54px)}.award a{color:#1238a6;font-weight:700}
@@ -89,14 +101,14 @@ h2{font-size:clamp(32px,4.6vw,50px)}p{margin:0;max-width:64ch}a{color:#9fd6ff}bu
 @media(max-width:940px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.award,.tr{grid-template-columns:minmax(0,1fr)}details ul{columns:1}}@media(max-width:440px){.four{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="certificates" class="cert band"><div class="in"><h2>Certificates and recognition</h2>
-<div class="award"><div class="n">Rising star</div><div>Certificate of appreciation from <b>ACL Digital</b>, an ALTEN group company, 2022–23, for quick ramp-up and being the rising star of the Solutions QA team in its Radware centre. <a href="https://drive.google.com/file/d/1cW7DPfZ4VfXIkkcAXj0Rf2_qt4N4tWFf/view">View certificate</a></div></div>
+<div class="award"><div class="n">Rising star</div><div>Certificate of appreciation from <b>ACL Digital</b>, an ALTEN group company, 2022–23, for quick ramp-up and being the rising star of the Solutions QA team in its Radware centre. <a class="v" href="certs/acl.jpg" data-t="ACL Digital certificate of appreciation, 2022–23">View certificate</a></div></div>
 <h3>NPTEL Elite certifications</h3><div class="four" id="nptel"></div>
 <h3>Courses, training and internship</h3><div class="tr" id="train"></div>
-<details><summary>Competitions, workshops and webinars (13)</summary><ul id="ev"></ul></details></div></section>
+<details><summary>Competitions, workshops and webinars (12)</summary><ul id="ev"></ul></details></div></section>
 
 <style>.con .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px}.mail{display:inline-block;font:800 clamp(19px,2.3vw,27px) "Red Hat Display",sans-serif;color:#fff;overflow-wrap:anywhere;margin:18px 0 20px}@media(max-width:760px){.con .in{grid-template-columns:minmax(0,1fr)}}</style>
 <footer id="contact" class="con band"><div class="in"><div><h2>Contact</h2><p style="margin-top:14px;color:var(--soft)">For roles or questions about any project, write to:</p><a class="mail" href="mailto:tejas.kantharaju@gmail.com">tejas.kantharaju@gmail.com</a>
-<div class="acts" style="margin:0"><button class="btn hot" id="copy">Copy email</button><a class="btn" href="https://github.com/tejas-gkt">github.com/tejas-gkt</a></div></div>
+<div class="acts" style="margin:0"><button class="btn hot" id="copy">Copy email</button><a class="btn" href="https://github.com/tejas-gkt">github.com/tejas-gkt</a><a class="btn res" hidden>Resume</a></div></div>
 <div><h3 style="font-size:26px">Background</h3><p style="margin-top:14px">Electronics and Communication Engineering, S J C Institute of Technology, Chickballapur. Worked in the Solutions QA team of ACL Digital’s Radware centre. In 2026, completed NPTEL courses in VLSI design flow and in optimizing computer systems for machine learning.</p></div></div></footer>
 </div>
 
@@ -115,6 +127,8 @@ h2{font-size:clamp(32px,4.6vw,50px)}p{margin:0;max-width:64ch}a{color:#9fd6ff}bu
 
 <script>
 {
+/* RESUME: paste the resume's share link between the quotes and a Resume button appears on the home page and in Contact. */
+const RESUME='';
 /* EDIT HERE. repo is the repository name under github.com/tejas-gkt. */
 const G={
 soc:['Processors and interconnect','Cores, caches, memory and the wiring between them.'],
@@ -255,7 +269,7 @@ ct:'Hottest temperature reached (the limit is 50 °C)',b:[['Plain thermostat',80
 v:['434 simulated runs of single faults','243 pairs of sensor faults'],
 l:['15 of the 243 fault pairs exceed 50 °C unless a separate 48 °C cut-off switch is fitted','A learning project, not a certified safety device'],k:'C, C++, ESP32, MQTT'}
 ];
-const $=i=>document.getElementById(i),D='https://drive.google.com/file/d/',Q=matchMedia('(prefers-reduced-motion:reduce)');
+const $=i=>document.getElementById(i),Q=matchMedia('(prefers-reduced-motion:reduce)');
 const span={soc:['w3','w3','','','','w3','w3'],imc:['w6','w3','w3','w3','w3'],pow:['w3','w3','w3','w3'],fw:['w3','w3','','','','w6']};
 const by=g=>P.filter(p=>p.g===g);
 $('plan').innerHTML=['soc','imc','fw','pow'].map(g=>`<div class="reg ${g}" style="--c:var(--${g})"><h3>${G[g][0]}</h3>${by(g).map((p,i)=>`<a class="${span[g][i]}" data-id="${p.id}" href="#${p.id}"><span>${p.s}</span></a>`).join('')}</div>`).join('');
@@ -276,20 +290,30 @@ function filter(){const words=$('q').value.toLowerCase().split(/\s+/).filter(Boo
 $('fil').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===area));$('count').textContent=c===22?G[area]?.[1]||'Showing all 22 projects':`Showing ${c} of 22 projects`;$('none').hidden=c>0;try{sessionStorage.setItem('find',JSON.stringify([area,$('q').value]))}catch{}}
 try{const s=JSON.parse(sessionStorage.getItem('find'));if(s){area=G[s[0]]?s[0]:'';$('q').value=s[1]}}catch{}
 $('fil').addEventListener('click',e=>{const b=e.target.closest('button');if(b){area=b.dataset.g;filter()}});$('q').addEventListener('input',filter);$('reset').addEventListener('click',()=>{area='';$('q').value='';filter();$('q').focus()});filter();
-/* Certificates */
-$('nptel').innerHTML=[['73%','VLSI Design Flow: RTL to GDS','IIIT Delhi, Jul–Oct 2026','1T4DpOUkrT16gnA0LOaxdukx1grbCB307'],['71%','Computer System Optimizations for ML','IISc Bangalore, Jul–Oct 2026','1FYY7nJrDVjpiQvh2NrzFhq3B3BQhU2NT'],['71%','Programming, Data Structures and Algorithms Using Python','IIT Madras, Jan–Mar 2021'],['61%','Problem Solving Through Programming in C','IIT Kharagpur, Jul–Oct 2018']].map(c=>`<div><span class="n">${c[0]}</span><b>${c[1]}</b><small>${c[2]}</small>${c[3]?`<a href="${D+c[3]}/view">View certificate</a>`:''}</div>`).join('');
+/* Certificates: images live in the certs folder */
+const view=(f,t)=>`<a class="v" href="certs/${f}.jpg" data-t="${t}">View certificate</a>`;
+$('nptel').innerHTML=[
+['73%','VLSI Design Flow: RTL to GDS','IIIT Delhi, Jul–Oct 2026','vlsi'],
+['71%','Computer System Optimizations for ML','IISc Bangalore, Jul–Oct 2026','ml'],
+['71%','Programming, Data Structures and Algorithms Using Python','IIT Madras, Jan–Mar 2021','python'],
+['61%','Problem Solving Through Programming in C','IIT Kharagpur, Jul–Oct 2018','c']].map(c=>`<div><span class="n">${c[0]}</span><b>${c[1]}</b><small>${c[2]}</small>${view(c[3],c[1])}</div>`).join('');
 $('train').innerHTML=[
-['Fundamentals of IoT and Data Science, online internship','IEEE Bangalore Section and Entuple Technologies, Aug–Oct 2020',D+'1HW9Zit_TnTA4S8bVpoV6FFzSMZAQq_I7/view'],
-['Python Classes and Inheritance','University of Michigan on Coursera, Nov 2020','https://coursera.org/verify/RWHQ8W4EURGG'],
-['Python for Data Science','IBM badge, Aug 2020',D+'1YFH0rYy8bq-6JE3ct_79UIN3g7UPPuGc/view'],
-['Web Development using PHP and MySQL','Skyfi Labs, Jul–Aug 2020',D+'1L39dPZZ3-PnG_zvBZCw7lncmOjn0MnfP/view'],
-['Software Engineering Virtual Experience','InsideSherpa, Jun 2020',D+'1H2DHoVfaRpAAh_EJsVl_NiasWcKKW0C5/view'],
-['Planetary Geosciences: the Moon and Mars','Indian Institute of Remote Sensing (IIRS), Jun 2020',D+'1893jWRJgfNXM_wFpTC0YZAaVfQZxOK3u/view'],
-['Python for Data Science, skill enhancement programme','Forsk Coding School, Apr 2020',D+'1jaX2uTwDXZ2NlLzvMT9OI04feETJR9_Z/view'],
-['Code Like Corporate, with an employee records website as project','ZESTECH Global and SJCIT, Jan 2020'],
-['Diploma in Computer Programming, first class','Shree Infotech, May–Nov 2017']].map(c=>`<div><b>${c[0]}</b><small>${c[1]}</small>${c[2]?`<a href="${c[2]}">View certificate</a>`:''}</div>`).join('');
-$('ev').innerHTML=['Startup planning, legal and ethical steps, SJCIT, Mar 2021','National Innovation and Startup Policy, SJCIT, Nov 2020','My Story motivational session, SJCIT, Nov 2020','Entrepreneurship and innovation workshop, SJCIT, Nov 2020','Raspberry Pi and its Applications, Vemana IT, Oct 2020','Hands-on Internet of Things and its protocols, SJCIT, Aug 2020','International webinar on blockchain technology, SJCIT, Aug 2020','Embedded System and IoT, City Engineering College, Jul 2020','Startup quiz, SJCIT, Jun 2020','CODE\\WIN 1.0 programming challenge, IEEE KSIT, May 2020','ISSS Community Chip, 2019–20','Line follower event, Techtronics, May 2019','National-level C programming competition, Aahvaan, May 2018'].map(x=>`<li>${x}</li>`).join('');
+['JPMorgan Chase Software Engineering Virtual Experience','Financial data feeds, frontend web development and data visualization. Through InsideSherpa, Jun 2020','jpmorgan'],
+['ISRO online course: Planetary Geosciences, the Moon and Mars','Indian Institute of Remote Sensing, Indian Space Research Organisation, Jun 2020','isro'],
+['MEMS: ISSS Community Chip','Institute of Smart Structures and Systems, IISc campus, Bengaluru, 2019–20','mems'],
+['Fundamentals of IoT and Data Science, online internship','IEEE Bangalore Section and Entuple Technologies, Aug–Oct 2020','iot'],
+['Python Classes and Inheritance','University of Michigan on Coursera, Nov 2020','coursera','https://coursera.org/verify/RWHQ8W4EURGG'],
+['Python for Data Science','IBM badge, Aug 2020','ibm'],
+['Web Development using PHP and MySQL','Skyfi Labs, Jul–Aug 2020','skyfi'],
+['Python for Data Science, skill enhancement programme','Forsk Coding School, Apr 2020','forsk'],
+['Code Like Corporate, with an employee records website as project','ZESTECH Global and SJCIT, Jan 2020','zestech'],
+['Diploma in Computer Programming, first class','Shree Infotech, May–Nov 2017','diploma']].map(c=>`<div><b>${c[0]}</b><small>${c[1]}</small>${view(c[2],c[0])}${c[3]?` · <a href="${c[3]}">Verify online</a>`:''}</div>`).join('');
+$('ev').innerHTML=['Startup planning, legal and ethical steps, SJCIT, Mar 2021','National Innovation and Startup Policy, SJCIT, Nov 2020','My Story motivational session, SJCIT, Nov 2020','Entrepreneurship and innovation workshop, SJCIT, Nov 2020','Raspberry Pi and its Applications, Vemana IT, Oct 2020','Hands-on Internet of Things and its protocols, SJCIT, Aug 2020','International webinar on blockchain technology, SJCIT, Aug 2020','Embedded System and IoT, City Engineering College, Jul 2020','Startup quiz, SJCIT, Jun 2020','CODE\\WIN 1.0 programming challenge, IEEE KSIT, May 2020','Line follower event, Techtronics, May 2019','National-level C programming competition, Aahvaan, May 2018'].map(x=>`<li>${x}</li>`).join('');
 $('copy').addEventListener('click',async()=>{let m='Copied';try{await navigator.clipboard.writeText('tejas.kantharaju@gmail.com')}catch{m='Select the address above'}$('copy').textContent=m;setTimeout(()=>$('copy').textContent='Copy email',2200)});
+/* Certificate viewer */
+document.addEventListener('click',e=>{const a=e.target.closest('a.v');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();$('dlgt').textContent=a.dataset.t;$('dlgi').src=a.getAttribute('href');$('dlgi').alt='Certificate: '+a.dataset.t;$('dlg').showModal()});
+$('dlgx').addEventListener('click',()=>$('dlg').close());$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+if(RESUME)document.querySelectorAll('.res').forEach(a=>{a.href=RESUME;a.hidden=false});
 /* Project pages */
 const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;let last='';
 function show(p){const i=P.indexOf(p),a=P[(i+21)%22],z=P[(i+1)%22],m=Math.max(...p.b.map(x=>x[1]));$('detail').style.setProperty('--c',`var(--${p.g})`);
@@ -303,6 +327,6 @@ function route(first){const h=location.hash.slice(1),p=P.find(x=>x.id===h);$('ho
 if(p){show(p);last=p.id;mark('projects');scrollTo({top:0,behavior:'instant'});if(first!==true)$('detail').querySelector('h1').focus({preventScroll:true});return}
 const c=last&&h==='projects'?$('card-'+last):null;last='';if(c&&!c.hidden){c.scrollIntoView({block:'center',behavior:'instant'});c.focus({preventScroll:true})}else if(h&&$(h))$(h).scrollIntoView()}
 addEventListener('hashchange',route);route(true);
-const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!$('home').hidden)mark(e.target.id)}),{rootMargin:'-45% 0px -50% 0px'});['top','projects','certificates','contact'].forEach(i=>spy.observe($(i)));
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!$('home').hidden)mark(e.target.id)}),{rootMargin:'-45% 0px -50% 0px'});['top','projects','sanjeevini','certificates','contact'].forEach(i=>spy.observe($(i)));
 }
 </script></body></html>

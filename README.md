@@ -2,5 +2,7 @@
 
 Source of my portfolio website: https://tejas-gkt.github.io
 
-The whole site is one file, `index.html`, with no build step. The project and
-certificate lists are in the script at the end of that file.
+- `index.html` is the whole site, with no build step. The project and
+  certificate lists are in the script at the end of the file.
+- `certs/` holds the certificate images.
+- To show a Resume button, paste a share link into `RESUME` in `index.html`.
