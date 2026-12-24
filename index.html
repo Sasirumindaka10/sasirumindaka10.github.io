@@ -1,97 +1,115 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Tejas G K</title>
-<meta name="claude:search" content="Portfolio website of Tejas G K, an electronics engineer. A chip floorplan in wine, coral, teal and gold acts as the menu: each of its 22 blocks opens a project in processors, in-memory computing, low-power and secure hardware, or firmware. Also lists certificates and contact details. Personal site, online resume.">
+<meta name="claude:search" content="Portfolio website of Tejas G K, an electronics engineer, on deep blue backgrounds. An animated chip floorplan is the menu: each of its 22 blocks opens a project in processors, in-memory computing, low-power and secure hardware, or firmware. Projects can be searched and filtered, and link to code on GitHub. Also lists certificates and contact details. Personal site, online resume.">
 <meta name="description" content="Tejas G K: 22 projects in digital design, in-memory computing and firmware.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Saira+Condensed:wght@600;700&display=swap">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0a1f6b">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff6f5,#1c0514);--ink:light-dark(#2f0922,#fbe9ee);--soft:light-dark(#6d4560,#cfa9bd);--line:light-dark(#e6cdd3,#4c2039);--wine:#3d0b2b;--link:light-dark(#a3123f,#ff9d80);
---soc:#ff8a66;--imc:#4accbb;--pow:#f2c572;--fw:#f4a9cb}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.n{font-family:"Saira Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0;font-weight:700}
-h2{font-size:clamp(32px,5vw,48px)}p{margin:0;max-width:66ch}a{color:var(--link)}
-:focus-visible{outline:3px solid #4accbb;outline-offset:3px}
-.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1240px;margin:auto}[hidden]{display:none!important}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* One blue palette in light and dark: deep blue ground, brighter blue bands, coral for the main action. */
+:root{color-scheme:dark;--bg:#0a1f6b;--band:#1238a6;--card:#143089;--line:#3557bd;--ink:#f1f6ff;--soft:#c0d2fb;--hot:#ff8370;--soc:#6fc4ff;--imc:#45dccf;--pow:#dce8ff;--fw:#b9adff;--dark:#07154c}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px;scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.n{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(32px,4.6vw,50px)}p{margin:0;max-width:64ch}a{color:#9fd6ff}button,input{font:inherit}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}[hidden]{display:none!important}
+.band{padding:clamp(48px,6vw,92px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:999px;border:1.5px solid #7f9df0;color:var(--ink);text-decoration:none;font-weight:700;background:none;cursor:pointer;transition:background .15s,transform .15s}
+.btn:hover{background:#ffffff22;transform:translateY(-2px)}.btn.hot{background:var(--hot);border-color:var(--hot);color:#2b0a1c}.btn.hot:hover{background:#ffa193}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
+
+<style>
+.nav{position:sticky;top:0;z-index:9;background:#0a1f6bf2;border-bottom:1px solid #2b4bb0;padding:0 max(5vw,16px)}
+.nav .in{display:flex;align-items:center;gap:6px;min-height:64px}.nav a{color:var(--soft);text-decoration:none;font-weight:500;padding:11px 13px;border-radius:999px}
+.nav a:hover,.nav a[aria-current]{color:#fff;background:#ffffff1c}.nav .me{margin-right:auto;padding-left:0;color:#fff;font:800 20px "Red Hat Display",sans-serif;background:none!important;white-space:nowrap}
+@media(max-width:620px){.nav .in{gap:0}.nav a{padding:11px 7px;font-size:14px}.nav .gh{display:none}.nav .me{font-size:16px}}
+</style>
+<div class="nav"><nav class="in" aria-label="Main"><a class="me" href="#top">Tejas G K</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a><a class="gh" href="https://github.com/tejas-gkt">GitHub</a></nav></div>
 
 <div id="home">
 <style>
-.hero{background:var(--wine);color:#fff0f0}
-.hero .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(52px,7vw,88px);line-height:.95;white-space:nowrap}.hero p{font-size:19px;margin-top:18px}
-.hero nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.hero nav a{color:#fff0f0;border:1.5px solid #a5657f;border-radius:4px;padding:10px 16px;text-decoration:none;font-weight:500;min-height:44px}
-.hero nav a:first-child{background:#fff0f0;color:var(--wine);border-color:#fff0f0}
-.die{padding:22px;background:repeating-linear-gradient(90deg,#d9a441 0 12px,transparent 12px 26px) 24px 5px/calc(100% - 48px) 11px no-repeat,repeating-linear-gradient(90deg,#d9a441 0 12px,transparent 12px 26px) 24px calc(100% - 5px)/calc(100% - 48px) 11px no-repeat,repeating-linear-gradient(0deg,#d9a441 0 12px,transparent 12px 26px) 5px 24px/11px calc(100% - 48px) no-repeat,repeating-linear-gradient(0deg,#d9a441 0 12px,transparent 12px 26px) calc(100% - 5px) 24px/11px calc(100% - 48px) no-repeat,#1f0516;border-radius:6px;box-shadow:14px 18px 0 #2a061c}
-.plan{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,6fr);gap:8px}
+.hero{background:linear-gradient(165deg,#1b4fd6,#0d2c92 62%,#0a1f6b);overflow:hidden;padding-block:clamp(40px,5vw,76px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(48px,6vw,96px);align-items:center}
+.hero h1{font-size:clamp(50px,6.6vw,88px);line-height:1;white-space:nowrap}.hero .lead{font-size:20px;margin-top:20px;color:#e2ecff}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:flex;flex-wrap:wrap;gap:14px 34px;margin:38px 0 0}.facts div{display:flex;flex-direction:column-reverse}.facts dt{color:var(--soft);font-size:15px}.facts dd{margin:0;font-size:34px}
+.chip{position:relative}.wires{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.wires path{fill:none;stroke:#4f83f5;stroke-width:2;vector-effect:non-scaling-stroke}.wires .via{stroke:#a9ccff;stroke-width:8;stroke-linecap:round}
+.wires .go{stroke:#fff;stroke-width:3;stroke-dasharray:7 93;animation:go 3.6s linear infinite}@keyframes go{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.die{position:relative;background:var(--dark);border-radius:14px;padding:16px;box-shadow:0 0 0 7px #a8c6ff,0 0 0 10px #0a1f6b,16px 22px 0 6px #08185a}
+.plan{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,6fr);gap:12px}
 .reg{display:grid;gap:4px;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:auto;grid-auto-rows:1fr}
-.reg h3{grid-column:1/-1;font-size:16px;font-weight:600;color:var(--c);padding:2px 0}
-.reg a{grid-column:span 2;min-height:64px;padding:8px;background-color:var(--c);color:#2a0620;text-decoration:none;font-weight:700;font-size:14px;line-height:1.15;display:flex;align-items:flex-end;transition:filter .15s;overflow-wrap:normal}
-.reg a.w3{grid-column:span 3}.reg a.w4{grid-column:span 4}.reg a.w6{grid-column:span 6}.reg a:hover{filter:brightness(1.18)}
-.soc a{background-image:linear-gradient(#0000 45%,var(--c) 62%),repeating-linear-gradient(0deg,#0002 0 2px,#0000 2px 7px)}
-.imc a{background-image:linear-gradient(#0000 40%,var(--c) 60%),radial-gradient(#0a4a44 1.2px,#0000 1.6px);background-size:auto,6px 6px}
-.pow a{background-image:linear-gradient(#0000 45%,var(--c) 62%),repeating-linear-gradient(90deg,#0002 0 3px,#0000 3px 8px)}
-.fw a{background-image:linear-gradient(#0000 45%,var(--c) 62%),repeating-linear-gradient(135deg,#0002 0 2px,#0000 2px 8px)}
-@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.plan{grid-template-columns:minmax(0,1fr)}.die{box-shadow:none}.reg a,.reg a.w4{grid-column:span 3}.reg a.w6,.soc a:last-child{grid-column:span 6}.reg.fw a.w6{grid-column:span 3}}
+.reg h3{grid-column:1/-1;font-size:14px;font-weight:700;letter-spacing:0;color:var(--c);padding:2px 0 4px}
+.reg a{grid-column:span 2;min-height:60px;padding:8px;border-radius:4px;background-color:var(--c);color:var(--dark);text-decoration:none;font-weight:700;font-size:14px;line-height:1.15;display:flex;align-items:flex-end;transition:transform .15s,background-color .15s}
+.reg a.w3{grid-column:span 3}.reg a.w6{grid-column:span 6}.reg a.on,.reg a:hover,.reg a:focus-visible{background-color:#fff;transform:scale(1.04);z-index:1;box-shadow:0 0 0 3px var(--hot)}
+.soc a,.art.soc{background-image:repeating-linear-gradient(0deg,#07154c26 0 2px,#0000 2px 7px)}.imc a,.art.imc{background-image:radial-gradient(#07154c66 1.2px,#0000 1.6px);background-size:6px 6px}
+.pow a,.art.pow{background-image:repeating-linear-gradient(90deg,#07154c26 0 3px,#0000 3px 8px)}.fw a,.art.fw{background-image:repeating-linear-gradient(135deg,#07154c26 0 2px,#0000 2px 8px)}
+.reg a span{background:var(--c);padding:1px 3px;margin:-1px -3px;border-radius:2px}.reg a.on span,.reg a:hover span,.reg a:focus-visible span{background:#fff}
+.peek{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;align-items:center;margin-top:14px;padding:12px 14px;border-radius:8px;background:#102a85;color:#fff;text-decoration:none;min-height:86px}
+.peek .n{font-size:30px;color:var(--c);white-space:nowrap;min-width:120px}.peek b{display:block;line-height:1.25}.peek small{font-size:14px;line-height:1.35;color:var(--soft);display:block}
+@media(max-width:940px){.hero .in{grid-template-columns:minmax(0,1fr)}.wires{display:none}.die{box-shadow:0 0 0 6px #a8c6ff}}
+@media(max-width:560px){.plan{grid-template-columns:minmax(0,1fr)}.reg a{grid-column:span 3}.reg a.w6,.reg.soc a:last-child{grid-column:span 6}.reg.fw a.w6{grid-column:span 3}.peek{grid-template-columns:minmax(0,1fr);min-height:136px}}
 </style>
-<header class="hero band"><div class="in">
-<div><h1>Tejas G K</h1>
-<p>Electronics engineer working on processors, computing inside memory, low-power and secure hardware, and the firmware that runs on it. Each block on this chip is one of 22 projects.</p>
-<nav aria-label="Sections"><a href="#projects">All projects</a><a href="#certificates">Certificates</a><a href="https://github.com/tejas-gkt">GitHub</a><a href="#contact">Contact</a></nav></div>
-<div class="die"><div class="plan" id="plan"></div></div>
+<header id="top" class="hero band"><div class="in">
+<div><h1>Tejas G K</h1><p class="lead">Electronics engineer working on processors, computing inside memory, low-power and secure hardware, and the firmware that runs on it.</p>
+<div class="acts"><a class="btn hot" href="#projects">Browse projects</a><a class="btn" href="https://github.com/tejas-gkt">Code on GitHub</a></div>
+<dl class="facts"><div><dt>projects with public code</dt><dd class="n">22</dd></div><div><dt>NPTEL Elite certificates</dt><dd class="n">4</dd></div><div><dt>rising star at ACL Digital</dt><dd class="n">2022–23</dd></div></dl></div>
+<div class="chip"><svg class="wires" id="wires" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+<div class="die"><div class="plan" id="plan"></div><a class="peek" id="peek" href="#riscv"></a></div></div>
 </div></header>
 
 <style>
-.g{margin-top:44px}.g>h3{font-size:26px;padding:10px 14px;background:var(--c);color:#2a0620}
-.g>p{color:var(--soft);margin:12px 0 4px}
-.row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr);gap:8px 28px;padding:18px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;align-items:baseline}
-.row b{font-size:20px;line-height:1.2;color:var(--link)}.row:hover b{text-decoration:underline}
-.row .n{font-size:34px;display:block}.row small{font-size:15px;color:var(--soft);display:block}
-@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr)}}
+.tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:16px 24px;align-items:center;margin:30px 0 10px}
+.fil{display:flex;flex-wrap:wrap;gap:8px}.fil button{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid #4a6cd3;background:none;color:var(--ink);font-weight:500;cursor:pointer}
+.fil button:hover{background:#ffffff1c}.fil button[aria-pressed=true]{background:var(--c,#fff);border-color:var(--c,#fff);color:var(--dark);font-weight:700}
+#q{width:100%;min-height:48px;border-radius:999px;border:1.5px solid #6b8ae6;background:#081a5c;color:#fff;padding:8px 20px;font-size:16px}#q::placeholder{color:#a9bff5}
+.count{color:var(--soft);font-size:15px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px}
+.card{display:flex;flex-direction:column;background:var(--card);border-radius:14px;overflow:hidden;color:var(--ink);text-decoration:none;transition:transform .18s,background .18s;scroll-margin-top:90px}
+.card:hover,.card:focus-visible{transform:translateY(-6px);background:#1b41b0}.art{background-color:var(--c);color:var(--dark);padding:18px 20px 16px;min-height:128px;display:flex;flex-direction:column;justify-content:flex-end}
+.art .n{font-size:40px}.art .n,.art small{align-self:flex-start;background:var(--c);padding:0 5px;margin-left:-5px;border-radius:3px}.art small{font-size:14px;line-height:1.35;font-weight:500}
+.card div.t{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}.card h3{font-size:22px}.card p{color:#d5e1ff;font-size:16px;line-height:1.5}.card .g{margin-top:auto;padding-top:8px;color:var(--c);font-size:14px;font-weight:700}
+.none{padding:36px;background:var(--card);border-radius:14px}
+@media(max-width:820px){.tools{grid-template-columns:minmax(0,1fr)}}
 </style>
 <main id="projects" class="band"><div class="in"><h2>Projects</h2>
-<p style="margin-top:14px">Results come from simulation, emulation, FPGA tools and synthesis. None of these designs has run on silicon or a physical board yet, and every project page lists what is still unproven.</p>
-<div id="list"></div></div></main>
+<p style="margin-top:14px;color:var(--soft)">Results come from simulation, emulation, FPGA tools and synthesis. None of these designs has run on silicon or a physical board yet, and every project page lists what is still unproven.</p>
+<div class="tools"><div class="fil" id="fil" role="group" aria-label="Filter projects by area"></div><input id="q" type="search" placeholder="Search, e.g. RISC-V or ESP32" aria-label="Search projects" autocomplete="off"></div>
+<p class="count" id="count" role="status"></p><div class="grid" id="list"></div>
+<div class="none" id="none" hidden><p>No project matches that search.</p><button class="btn" id="reset" style="margin-top:14px">Show all projects</button></div></div></main>
 
 <style>
-.cert{background:var(--wine);color:#fff0f0}.cert a{color:#ffb39c}
-.award{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 40px;margin:32px 0;padding:26px;background:#f2c572;color:#2a0620;align-items:center}
-.award .n{font-size:clamp(34px,5vw,52px)}
-.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.four .n{font-size:56px;color:#4accbb}.four b{display:block;line-height:1.25;margin:6px 0}
-.cert small{font-size:15px;color:#e2bccb}.award small{color:#2a0620}
-.cert h3{font-size:26px;margin:44px 0 10px}
-.tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.tr div{padding:14px 0;border-top:1px solid #6d2f50}.tr small{display:block}
-details summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:700}details ul{margin:0;padding-left:20px;columns:2;column-gap:48px}details li{break-inside:avoid;padding:4px 0}
-@media(max-width:860px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.award,.tr{grid-template-columns:minmax(0,1fr)}details ul{columns:1}}
+.cert{background:var(--band)}.cert h3{font-size:26px;margin:52px 0 18px}.cert small{color:#d3e0ff;font-size:15px;display:block}
+.award{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 36px;margin-top:32px;padding:30px;border-radius:14px;background:#f1f6ff;color:#0a1f6b;align-items:center}
+.award .n{font-size:clamp(34px,4.6vw,54px)}.award a{color:#1238a6;font-weight:700}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.four>div{background:#0c2577;border-radius:14px;padding:22px}.four .n{font-size:52px;color:var(--imc);display:block}.four b{display:block;line-height:1.3;margin:10px 0 6px}
+.tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.tr div{padding:16px 0;border-top:1px solid #5b7fe6}.tr b{line-height:1.35;display:block}
+.cert details{margin-top:40px;background:#0c2577;border-radius:14px;padding:6px 22px}summary{cursor:pointer;min-height:48px;padding:11px 0;font-weight:700}details ul{margin:0 0 16px;padding-left:20px;columns:2;column-gap:48px}details li{break-inside:avoid;padding:4px 0}
+@media(max-width:940px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.award,.tr{grid-template-columns:minmax(0,1fr)}details ul{columns:1}}@media(max-width:440px){.four{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="certificates" class="cert band"><div class="in"><h2>Certificates and recognition</h2>
-<div class="award"><div class="n">Rising star, 2022–23</div><div>Certificate of appreciation from <b>ACL Digital</b>, an ALTEN group company, for quick ramp-up and being the rising star of the Solutions QA team in its Radware centre. <a style="color:#7a0f33" href="https://drive.google.com/file/d/1cW7DPfZ4VfXIkkcAXj0Rf2_qt4N4tWFf/view">View certificate</a></div></div>
+<div class="award"><div class="n">Rising star</div><div>Certificate of appreciation from <b>ACL Digital</b>, an ALTEN group company, 2022–23, for quick ramp-up and being the rising star of the Solutions QA team in its Radware centre. <a href="https://drive.google.com/file/d/1cW7DPfZ4VfXIkkcAXj0Rf2_qt4N4tWFf/view">View certificate</a></div></div>
 <h3>NPTEL Elite certifications</h3><div class="four" id="nptel"></div>
 <h3>Courses, training and internship</h3><div class="tr" id="train"></div>
-<h3>Competitions, workshops and webinars</h3>
-<details><summary>Show all 13</summary><ul id="ev"></ul></details>
-</div></section>
+<details><summary>Competitions, workshops and webinars (13)</summary><ul id="ev"></ul></details></div></section>
 
-<style>.con .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}.mail{font-size:clamp(20px,2.6vw,28px);font-weight:700;overflow-wrap:anywhere}@media(max-width:700px){.con .in{grid-template-columns:minmax(0,1fr)}}</style>
-<footer id="contact" class="con band"><div class="in"><div><h2>Contact</h2><p style="margin:14px 0">For roles or questions about any project, write to:</p><a class="mail" href="mailto:tejas.kantharaju@gmail.com">tejas.kantharaju@gmail.com</a><br><a class="mail" style="display:inline-block;margin-top:12px" href="https://github.com/tejas-gkt">github.com/tejas-gkt</a></div>
+<style>.con .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px}.mail{display:inline-block;font:800 clamp(19px,2.3vw,27px) "Red Hat Display",sans-serif;color:#fff;overflow-wrap:anywhere;margin:18px 0 20px}@media(max-width:760px){.con .in{grid-template-columns:minmax(0,1fr)}}</style>
+<footer id="contact" class="con band"><div class="in"><div><h2>Contact</h2><p style="margin-top:14px;color:var(--soft)">For roles or questions about any project, write to:</p><a class="mail" href="mailto:tejas.kantharaju@gmail.com">tejas.kantharaju@gmail.com</a>
+<div class="acts" style="margin:0"><button class="btn hot" id="copy">Copy email</button><a class="btn" href="https://github.com/tejas-gkt">github.com/tejas-gkt</a></div></div>
 <div><h3 style="font-size:26px">Background</h3><p style="margin-top:14px">Electronics and Communication Engineering, S J C Institute of Technology, Chickballapur. Worked in the Solutions QA team of ACL Digital’s Radware centre. In 2026, completed NPTEL courses in VLSI design flow and in optimizing computer systems for machine learning.</p></div></div></footer>
 </div>
 
 <style>
-.top{background:var(--c);color:#2a0620}.top a{color:#2a0620;font-weight:700}.top h1{font-size:clamp(38px,6vw,64px);margin:18px 0 14px}.top p{font-size:20px}
-.top .in{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px 56px;align-items:end}.top .n{font-size:clamp(52px,8vw,92px);line-height:.95}
-.top a.code{display:inline-block;margin-top:20px;background:#2a0620;color:#fff0f0;padding:11px 18px;border-radius:4px;text-decoration:none}
-.back{display:inline-block;padding:10px 0}
-.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px}.cols h2{font-size:30px;margin-bottom:12px}.cols ul{margin:0;padding-left:20px}.cols li{margin-bottom:8px}
-.bar{margin:14px 0}.bar div{display:flex;justify-content:space-between;gap:16px;font-size:16px}.bar i{display:block;height:18px;background:var(--line);margin-top:4px}.bar i.hi{background:var(--c)}.bar b{white-space:nowrap}
-.pn{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);margin-top:48px;padding-top:12px}.pn a{padding:10px 0;font-weight:700}.pn a:last-child{text-align:right}
-@media(max-width:760px){.top .in,.cols{grid-template-columns:minmax(0,1fr)}}
+.dh{background:linear-gradient(165deg,#1b4fd6,#0f3199)}.dh .band{padding-block:clamp(26px,3vw,44px) clamp(36px,4vw,60px)}.dh .in{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px 56px;align-items:center}
+.back{grid-column:1/-1;justify-self:start;color:#fff;font-weight:700;padding:10px 0}.dh h1{font-size:clamp(36px,5vw,62px);outline:0}.dh p{font-size:20px;margin:16px 0 24px;color:#e6eeff}
+.tag{display:inline-block;background:var(--c);color:var(--dark);font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.key{border-radius:14px;min-height:210px;padding:26px;justify-content:flex-end}.key .n{font-size:clamp(46px,6vw,76px)}.key small{font-size:17px}
+.body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.body section{background:var(--card);border-radius:14px;padding:clamp(20px,2.6vw,32px)}.body h2{font-size:26px;margin-bottom:14px}.body .wide{grid-column:1/-1;background:#0c2577}
+.body ul{margin:0;padding-left:20px}.body li{margin-bottom:9px}.body li::marker{color:var(--c)}
+.bar{margin:18px 0 0}.bar div{display:flex;justify-content:space-between;gap:16px}.bar b{white-space:nowrap}.bar i{display:block;height:22px;border-radius:4px;background:#5674d3;margin-top:6px;transform-origin:left;animation:grow .7s ease-out}.bar i.hi{background:var(--c)}@keyframes grow{from{transform:scaleX(0)}}
+.pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}.pn a{border:1.5px solid #4a6cd3;border-radius:14px;padding:18px 22px;text-decoration:none;color:#fff;font-weight:700}.pn a:hover{background:#ffffff14}.pn small{display:block;color:var(--soft);font-weight:400}.pn a:last-child{text-align:right}
+@media(max-width:800px){.dh .in,.body{grid-template-columns:minmax(0,1fr)}.key{min-height:150px}}
 </style>
 <article id="detail" hidden></article>
 
@@ -237,12 +255,29 @@ ct:'Hottest temperature reached (the limit is 50 °C)',b:[['Plain thermostat',80
 v:['434 simulated runs of single faults','243 pairs of sensor faults'],
 l:['15 of the 243 fault pairs exceed 50 °C unless a separate 48 °C cut-off switch is fitted','A learning project, not a certified safety device'],k:'C, C++, ESP32, MQTT'}
 ];
-const $=i=>document.getElementById(i),D='https://drive.google.com/file/d/';
+const $=i=>document.getElementById(i),D='https://drive.google.com/file/d/',Q=matchMedia('(prefers-reduced-motion:reduce)');
 const span={soc:['w3','w3','','','','w3','w3'],imc:['w6','w3','w3','w3','w3'],pow:['w3','w3','w3','w3'],fw:['w3','w3','','','','w6']};
 const by=g=>P.filter(p=>p.g===g);
-$('plan').innerHTML=['soc','imc','fw','pow'].map(g=>`<div class="reg ${g}" style="--c:var(--${g})"><h3>${G[g][0]}</h3>${by(g).map((p,i)=>`<a class="${span[g][i]}" href="#${p.id}">${p.s}</a>`).join('')}</div>`).join('');
-$('list').innerHTML=Object.keys(G).map(g=>`<section class="g" style="--c:var(--${g})"><h3>${G[g][0]}</h3><p>${G[g][1]}</p>${by(g).map(p=>`<a class="row" href="#${p.id}"><b>${p.t}</b><span>${p.one}</span><span><span class="n">${p.n}</span><small>${p.nl}</small></span></a>`).join('')}</section>`).join('');
-$('nptel').innerHTML=[['73%','VLSI Design Flow: RTL to GDS','IIIT Delhi, Jul–Oct 2026','1T4DpOUkrT16gnA0LOaxdukx1grbCB307'],['71%','Computer System Optimizations for ML','IISc Bangalore, Jul–Oct 2026','1FYY7nJrDVjpiQvh2NrzFhq3B3BQhU2NT'],['71%','Programming, Data Structures and Algorithms Using Python','IIT Madras, Jan–Mar 2021'],['61%','Problem Solving Through Programming in C','IIT Kharagpur, Jul–Oct 2018']].map(c=>`<div><span class="n">${c[0]}</span><b>${c[1]}</b><small>${c[2]}</small>${c[3]?`<br><a href="${D+c[3]}/view">View certificate</a>`:''}</div>`).join('');
+$('plan').innerHTML=['soc','imc','fw','pow'].map(g=>`<div class="reg ${g}" style="--c:var(--${g})"><h3>${G[g][0]}</h3>${by(g).map((p,i)=>`<a class="${span[g][i]}" data-id="${p.id}" href="#${p.id}"><span>${p.s}</span></a>`).join('')}</div>`).join('');
+/* Wires around the chip */
+{const w=[],far=[34,20,42,26,38,16,30];const add=(x,y,dx,dy,i)=>{const f=far[i%7],k=(i%2?1:-1)*3;w.push(dx?`M${x} ${y}h${dx*3}l${dx*3} ${k}h${dx*f}`:`M${x} ${y}v${dy*4}l${k} ${dy*4}v${dy*f}`)};
+for(let i=0;i<15;i++){add(6+i*6.3,0,0,-1,i);add(6+i*6.3,100,0,1,i+3)}for(let i=0;i<13;i++)add(100,7+i*7.2,1,0,i);
+$('wires').innerHTML=w.map((d,i)=>`<path d="${d}"/>${i%4===1?`<path class="go" pathLength="100" d="${d}" style="animation-delay:${-i*.37}s"/>`:''}`).join('')+[...Array(12)].map((_,i)=>`<path d="M0 ${9+i*7.4}h-${i%2?3.5:2}"/><path class="via" d="M-${i%2?3.5:2} ${9+i*7.4}h.01"/>`).join('')}
+/* Chip preview: cycles until the visitor touches it */
+let at=0,timer;const blocks=[...document.querySelectorAll('#plan a')];
+function peek(el){blocks.forEach(b=>b.classList.toggle('on',b===el));const p=P.find(x=>x.id===el.dataset.id),k=$('peek');k.href='#'+p.id;k.style.setProperty('--c',`var(--${p.g})`);k.innerHTML=`<span class="n">${p.n}</span><span><b>${p.t}</b><small>${p.nl}</small></span>`}
+const stop=()=>clearInterval(timer);peek(blocks[0]);if(!Q.matches)timer=setInterval(()=>{if(!document.hidden&&!$('home').hidden)peek(blocks[at=(at+5)%22])},3200);
+blocks.forEach(b=>['pointerenter','focus'].forEach(e=>b.addEventListener(e,()=>{stop();peek(b)})));$('peek').addEventListener('pointerenter',stop);$('peek').addEventListener('focus',stop);
+/* Project list, filter and search */
+$('list').innerHTML=P.map(p=>`<a class="card" id="card-${p.id}" href="#${p.id}" style="--c:var(--${p.g})"><div class="art ${p.g}"><span class="n">${p.n}</span><small>${p.nl}</small></div><div class="t"><h3>${p.t}</h3><p>${p.one}</p><span class="g">${G[p.g][0]}</span></div></a>`).join('');
+$('fil').innerHTML=`<button data-g="">All 22</button>`+Object.keys(G).map(g=>`<button data-g="${g}" style="--c:var(--${g})">${G[g][0]} (${by(g).length})</button>`).join('');
+let area='';const text=p=>[p.t,p.s,p.one,p.nl,p.why,p.k,p.repo,G[p.g][0],...p.how].join(' ').toLowerCase();
+function filter(){const words=$('q').value.toLowerCase().split(/\s+/).filter(Boolean);let c=0;P.forEach(p=>{const ok=(!area||p.g===area)&&words.every(x=>text(p).includes(x));$('card-'+p.id).hidden=!ok;c+=ok});
+$('fil').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===area));$('count').textContent=c===22?G[area]?.[1]||'Showing all 22 projects':`Showing ${c} of 22 projects`;$('none').hidden=c>0;try{sessionStorage.setItem('find',JSON.stringify([area,$('q').value]))}catch{}}
+try{const s=JSON.parse(sessionStorage.getItem('find'));if(s){area=G[s[0]]?s[0]:'';$('q').value=s[1]}}catch{}
+$('fil').addEventListener('click',e=>{const b=e.target.closest('button');if(b){area=b.dataset.g;filter()}});$('q').addEventListener('input',filter);$('reset').addEventListener('click',()=>{area='';$('q').value='';filter();$('q').focus()});filter();
+/* Certificates */
+$('nptel').innerHTML=[['73%','VLSI Design Flow: RTL to GDS','IIIT Delhi, Jul–Oct 2026','1T4DpOUkrT16gnA0LOaxdukx1grbCB307'],['71%','Computer System Optimizations for ML','IISc Bangalore, Jul–Oct 2026','1FYY7nJrDVjpiQvh2NrzFhq3B3BQhU2NT'],['71%','Programming, Data Structures and Algorithms Using Python','IIT Madras, Jan–Mar 2021'],['61%','Problem Solving Through Programming in C','IIT Kharagpur, Jul–Oct 2018']].map(c=>`<div><span class="n">${c[0]}</span><b>${c[1]}</b><small>${c[2]}</small>${c[3]?`<a href="${D+c[3]}/view">View certificate</a>`:''}</div>`).join('');
 $('train').innerHTML=[
 ['Fundamentals of IoT and Data Science, online internship','IEEE Bangalore Section and Entuple Technologies, Aug–Oct 2020',D+'1HW9Zit_TnTA4S8bVpoV6FFzSMZAQq_I7/view'],
 ['Python Classes and Inheritance','University of Michigan on Coursera, Nov 2020','https://coursera.org/verify/RWHQ8W4EURGG'],
@@ -254,18 +289,20 @@ $('train').innerHTML=[
 ['Code Like Corporate, with an employee records website as project','ZESTECH Global and SJCIT, Jan 2020'],
 ['Diploma in Computer Programming, first class','Shree Infotech, May–Nov 2017']].map(c=>`<div><b>${c[0]}</b><small>${c[1]}</small>${c[2]?`<a href="${c[2]}">View certificate</a>`:''}</div>`).join('');
 $('ev').innerHTML=['Startup planning, legal and ethical steps, SJCIT, Mar 2021','National Innovation and Startup Policy, SJCIT, Nov 2020','My Story motivational session, SJCIT, Nov 2020','Entrepreneurship and innovation workshop, SJCIT, Nov 2020','Raspberry Pi and its Applications, Vemana IT, Oct 2020','Hands-on Internet of Things and its protocols, SJCIT, Aug 2020','International webinar on blockchain technology, SJCIT, Aug 2020','Embedded System and IoT, City Engineering College, Jul 2020','Startup quiz, SJCIT, Jun 2020','CODE\\WIN 1.0 programming challenge, IEEE KSIT, May 2020','ISSS Community Chip, 2019–20','Line follower event, Techtronics, May 2019','National-level C programming competition, Aahvaan, May 2018'].map(x=>`<li>${x}</li>`).join('');
-const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
-function show(p){const i=P.indexOf(p),a=P[(i+21)%22],z=P[(i+1)%22],m=Math.max(...p.b.map(x=>x[1]));
-$('detail').style.setProperty('--c',`var(--${p.g})`);
-$('detail').innerHTML=`<header class="top band"><div class="in"><div><a class="back" href="#projects">All projects</a><h1 tabindex="-1">${p.t}</h1><p>${p.one}</p><a class="code" href="https://github.com/tejas-gkt/${p.repo}">View code on GitHub</a></div><div><div class="n">${p.n}</div><p>${p.nl}</p></div></div></header>
-<div class="band"><div class="in"><div class="cols"><section><h2>The problem</h2><p>${p.why}</p></section><section><h2>How it works</h2>${ul(p.how)}</section>
-<section><h2>Result</h2><p>${p.ct}</p>${p.b.map(x=>`<div class="bar"><div><span>${x[0]}</span><b>${x[3]||x[1].toLocaleString('en')}</b></div><i class="${x[2]?'hi':''}" style="width:${Math.max(x[1]/m*100,.6)}%"></i></div>`).join('')}</section>
-<section><h2>How it was tested</h2>${ul(p.v)}<h2 style="margin-top:28px">Limits</h2>${ul(p.l)}</section></div>
-<p style="margin-top:36px"><b>Built with</b> ${p.k}</p>
-<nav class="pn" aria-label="Projects"><a href="#${a.id}">Previous: ${a.s}</a><a href="#${z.id}">Next: ${z.s}</a></nav></div></div>`}
-function route(first){const h=location.hash.slice(1),p=P.find(x=>x.id===h);$('home').hidden=!!p;$('detail').hidden=!p;
-document.title=p?p.t+' · Tejas G K':'Tejas G K';
-if(p){show(p);scrollTo(0,0);if(first!==true)$('detail').querySelector('h1').focus({preventScroll:true})}else if(h&&$(h))$(h).scrollIntoView()}
+$('copy').addEventListener('click',async()=>{let m='Copied';try{await navigator.clipboard.writeText('tejas.kantharaju@gmail.com')}catch{m='Select the address above'}$('copy').textContent=m;setTimeout(()=>$('copy').textContent='Copy email',2200)});
+/* Project pages */
+const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;let last='';
+function show(p){const i=P.indexOf(p),a=P[(i+21)%22],z=P[(i+1)%22],m=Math.max(...p.b.map(x=>x[1]));$('detail').style.setProperty('--c',`var(--${p.g})`);
+$('detail').innerHTML=`<header class="dh"><div class="band"><div class="in"><a class="back" href="#projects">Back to all projects</a><div><span class="tag">${G[p.g][0]}</span><h1 tabindex="-1">${p.t}</h1><p>${p.one}</p><a class="btn hot" href="https://github.com/tejas-gkt/${p.repo}">View code on GitHub</a></div><div class="art key ${p.g}"><span class="n">${p.n}</span><small>${p.nl}</small></div></div></div></header>
+<div class="band" style="padding-top:clamp(28px,3vw,44px)"><div class="in"><div class="body"><section><h2>The problem</h2><p>${p.why}</p><p style="margin-top:18px;color:var(--soft)"><b>Built with</b> ${p.k}</p></section><section><h2>How it works</h2>${ul(p.how)}</section>
+<section class="wide"><h2>Result</h2><p>${p.ct}</p>${p.b.map(x=>`<div class="bar"><div><span>${x[0]}</span><b>${x[3]||x[1].toLocaleString('en')}</b></div><i class="${x[2]?'hi':''}" style="width:${Math.max(x[1]/m*100,.6)}%"></i></div>`).join('')}</section>
+<section><h2>How it was tested</h2>${ul(p.v)}</section><section><h2>Limits</h2>${ul(p.l)}</section></div>
+<nav class="pn" aria-label="More projects"><a href="#${a.id}"><small>Previous</small>${a.t}</a><a href="#${z.id}"><small>Next</small>${z.t}</a></nav></div></div>`}
+const links=[...document.querySelectorAll('.nav a[href^="#"]')],mark=h=>links.forEach(l=>l.hash==='#'+h&&h!=='top'?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current'));
+function route(first){const h=location.hash.slice(1),p=P.find(x=>x.id===h);$('home').hidden=!!p;$('detail').hidden=!p;document.title=p?p.t+' · Tejas G K':'Tejas G K';
+if(p){show(p);last=p.id;mark('projects');scrollTo({top:0,behavior:'instant'});if(first!==true)$('detail').querySelector('h1').focus({preventScroll:true});return}
+const c=last&&h==='projects'?$('card-'+last):null;last='';if(c&&!c.hidden){c.scrollIntoView({block:'center',behavior:'instant'});c.focus({preventScroll:true})}else if(h&&$(h))$(h).scrollIntoView()}
 addEventListener('hashchange',route);route(true);
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!$('home').hidden)mark(e.target.id)}),{rootMargin:'-45% 0px -50% 0px'});['top','projects','certificates','contact'].forEach(i=>spy.observe($(i)));
 }
 </script></body></html>
