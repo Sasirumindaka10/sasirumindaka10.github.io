@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Tejas G K</title>
+<meta name="claude:search" content="Portfolio website of Tejas G K, an electronics engineer. A chip floorplan in wine, coral, teal and gold acts as the menu: each of its 22 blocks opens a project in processors, in-memory computing, low-power and secure hardware, or firmware. Also lists certificates and contact details. Personal site, online resume.">
+<meta name="description" content="Tejas G K: 22 projects in digital design, in-memory computing and firmware.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Saira+Condensed:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff6f5,#1c0514);--ink:light-dark(#2f0922,#fbe9ee);--soft:light-dark(#6d4560,#cfa9bd);--line:light-dark(#e6cdd3,#4c2039);--wine:#3d0b2b;--link:light-dark(#a3123f,#ff9d80);
+--soc:#ff8a66;--imc:#4accbb;--pow:#f2c572;--fw:#f4a9cb}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.n{font-family:"Saira Condensed","Arial Narrow",sans-serif;line-height:1.05;margin:0;font-weight:700}
+h2{font-size:clamp(32px,5vw,48px)}p{margin:0;max-width:66ch}a{color:var(--link)}
+:focus-visible{outline:3px solid #4accbb;outline-offset:3px}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1240px;margin:auto}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<div id="home">
+<style>
+.hero{background:var(--wine);color:#fff0f0}
+.hero .in{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(52px,7vw,88px);line-height:.95;white-space:nowrap}.hero p{font-size:19px;margin-top:18px}
+.hero nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.hero nav a{color:#fff0f0;border:1.5px solid #a5657f;border-radius:4px;padding:10px 16px;text-decoration:none;font-weight:500;min-height:44px}
+.hero nav a:first-child{background:#fff0f0;color:var(--wine);border-color:#fff0f0}
+.die{padding:22px;background:repeating-linear-gradient(90deg,#d9a441 0 12px,transparent 12px 26px) 24px 5px/calc(100% - 48px) 11px no-repeat,repeating-linear-gradient(90deg,#d9a441 0 12px,transparent 12px 26px) 24px calc(100% - 5px)/calc(100% - 48px) 11px no-repeat,repeating-linear-gradient(0deg,#d9a441 0 12px,transparent 12px 26px) 5px 24px/11px calc(100% - 48px) no-repeat,repeating-linear-gradient(0deg,#d9a441 0 12px,transparent 12px 26px) calc(100% - 5px) 24px/11px calc(100% - 48px) no-repeat,#1f0516;border-radius:6px;box-shadow:14px 18px 0 #2a061c}
+.plan{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,6fr);gap:8px}
+.reg{display:grid;gap:4px;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:auto;grid-auto-rows:1fr}
+.reg h3{grid-column:1/-1;font-size:16px;font-weight:600;color:var(--c);padding:2px 0}
+.reg a{grid-column:span 2;min-height:64px;padding:8px;background-color:var(--c);color:#2a0620;text-decoration:none;font-weight:700;font-size:14px;line-height:1.15;display:flex;align-items:flex-end;transition:filter .15s;overflow-wrap:normal}
+.reg a.w3{grid-column:span 3}.reg a.w4{grid-column:span 4}.reg a.w6{grid-column:span 6}.reg a:hover{filter:brightness(1.18)}
+.soc a{background-image:linear-gradient(#0000 45%,var(--c) 62%),repeating-linear-gradient(0deg,#0002 0 2px,#0000 2px 7px)}
+.imc a{background-image:linear-gradient(#0000 40%,var(--c) 60%),radial-gradient(#0a4a44 1.2px,#0000 1.6px);background-size:auto,6px 6px}
+.pow a{background-image:linear-gradient(#0000 45%,var(--c) 62%),repeating-linear-gradient(90deg,#0002 0 3px,#0000 3px 8px)}
+.fw a{background-image:linear-gradient(#0000 45%,var(--c) 62%),repeating-linear-gradient(135deg,#0002 0 2px,#0000 2px 8px)}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.plan{grid-template-columns:minmax(0,1fr)}.die{box-shadow:none}.reg a,.reg a.w4{grid-column:span 3}.reg a.w6,.soc a:last-child{grid-column:span 6}.reg.fw a.w6{grid-column:span 3}}
+</style>
+<header class="hero band"><div class="in">
+<div><h1>Tejas G K</h1>
+<p>Electronics engineer working on processors, computing inside memory, low-power and secure hardware, and the firmware that runs on it. Each block on this chip is one of 22 projects.</p>
+<nav aria-label="Sections"><a href="#projects">All projects</a><a href="#certificates">Certificates</a><a href="https://github.com/tejas-gkt">GitHub</a><a href="#contact">Contact</a></nav></div>
+<div class="die"><div class="plan" id="plan"></div></div>
+</div></header>
+
+<style>
+.g{margin-top:44px}.g>h3{font-size:26px;padding:10px 14px;background:var(--c);color:#2a0620}
+.g>p{color:var(--soft);margin:12px 0 4px}
+.row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr);gap:8px 28px;padding:18px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;align-items:baseline}
+.row b{font-size:20px;line-height:1.2;color:var(--link)}.row:hover b{text-decoration:underline}
+.row .n{font-size:34px;display:block}.row small{font-size:15px;color:var(--soft);display:block}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main id="projects" class="band"><div class="in"><h2>Projects</h2>
+<p style="margin-top:14px">Results come from simulation, emulation, FPGA tools and synthesis. None of these designs has run on silicon or a physical board yet, and every project page lists what is still unproven.</p>
+<div id="list"></div></div></main>
+
+<style>
+.cert{background:var(--wine);color:#fff0f0}.cert a{color:#ffb39c}
+.award{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 40px;margin:32px 0;padding:26px;background:#f2c572;color:#2a0620;align-items:center}
+.award .n{font-size:clamp(34px,5vw,52px)}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.four .n{font-size:56px;color:#4accbb}.four b{display:block;line-height:1.25;margin:6px 0}
+.cert small{font-size:15px;color:#e2bccb}.award small{color:#2a0620}
+.cert h3{font-size:26px;margin:44px 0 10px}
+.tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.tr div{padding:14px 0;border-top:1px solid #6d2f50}.tr small{display:block}
+details summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:700}details ul{margin:0;padding-left:20px;columns:2;column-gap:48px}details li{break-inside:avoid;padding:4px 0}
+@media(max-width:860px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.award,.tr{grid-template-columns:minmax(0,1fr)}details ul{columns:1}}
+</style>
+<section id="certificates" class="cert band"><div class="in"><h2>Certificates and recognition</h2>
+<div class="award"><div class="n">Rising star, 2022–23</div><div>Certificate of appreciation from <b>ACL Digital</b>, an ALTEN group company, for quick ramp-up and being the rising star of the Solutions QA team in its Radware centre. <a style="color:#7a0f33" href="https://drive.google.com/file/d/1cW7DPfZ4VfXIkkcAXj0Rf2_qt4N4tWFf/view">View certificate</a></div></div>
+<h3>NPTEL Elite certifications</h3><div class="four" id="nptel"></div>
+<h3>Courses, training and internship</h3><div class="tr" id="train"></div>
+<h3>Competitions, workshops and webinars</h3>
+<details><summary>Show all 13</summary><ul id="ev"></ul></details>
+</div></section>
+
+<style>.con .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}.mail{font-size:clamp(20px,2.6vw,28px);font-weight:700;overflow-wrap:anywhere}@media(max-width:700px){.con .in{grid-template-columns:minmax(0,1fr)}}</style>
+<footer id="contact" class="con band"><div class="in"><div><h2>Contact</h2><p style="margin:14px 0">For roles or questions about any project, write to:</p><a class="mail" href="mailto:tejas.kantharaju@gmail.com">tejas.kantharaju@gmail.com</a><br><a class="mail" style="display:inline-block;margin-top:12px" href="https://github.com/tejas-gkt">github.com/tejas-gkt</a></div>
+<div><h3 style="font-size:26px">Background</h3><p style="margin-top:14px">Electronics and Communication Engineering, S J C Institute of Technology, Chickballapur. Worked in the Solutions QA team of ACL Digital’s Radware centre. In 2026, completed NPTEL courses in VLSI design flow and in optimizing computer systems for machine learning.</p></div></div></footer>
+</div>
+
+<style>
+.top{background:var(--c);color:#2a0620}.top a{color:#2a0620;font-weight:700}.top h1{font-size:clamp(38px,6vw,64px);margin:18px 0 14px}.top p{font-size:20px}
+.top .in{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px 56px;align-items:end}.top .n{font-size:clamp(52px,8vw,92px);line-height:.95}
+.top a.code{display:inline-block;margin-top:20px;background:#2a0620;color:#fff0f0;padding:11px 18px;border-radius:4px;text-decoration:none}
+.back{display:inline-block;padding:10px 0}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px}.cols h2{font-size:30px;margin-bottom:12px}.cols ul{margin:0;padding-left:20px}.cols li{margin-bottom:8px}
+.bar{margin:14px 0}.bar div{display:flex;justify-content:space-between;gap:16px;font-size:16px}.bar i{display:block;height:18px;background:var(--line);margin-top:4px}.bar i.hi{background:var(--c)}.bar b{white-space:nowrap}
+.pn{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);margin-top:48px;padding-top:12px}.pn a{padding:10px 0;font-weight:700}.pn a:last-child{text-align:right}
+@media(max-width:760px){.top .in,.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article id="detail" hidden></article>
+
+<script>
+{
+/* EDIT HERE. repo is the repository name under github.com/tejas-gkt. */
+const G={
+soc:['Processors and interconnect','Cores, caches, memory and the wiring between them.'],
+imc:['Computing inside memory','Memory arrays that do the arithmetic themselves, and the controllers that make them usable.'],
+pow:['Low-power and trusted hardware','Circuits that save energy, check themselves or keep secrets.'],
+fw:['Firmware and embedded systems','Software for small chips that has to survive faults, power cuts and deadlines.']};
+const P=[
+{id:'riscv',repo:'rv32-pipelined-core',g:'soc',s:'RISC-V core',t:'Pipelined RISC-V processor',one:'A 32-bit RV32IMA core with five stages, branch prediction and two caches.',n:'1.26×',nl:'faster with branch prediction, average of nine programs',
+why:'A simple processor leaves most of its hardware idle. A pipeline keeps it busy, but dependent instructions, branches and slow memory all threaten to stall it.',
+how:['Forwarding removes the wait between dependent arithmetic instructions.','A tournament predictor combines two methods and learns which to trust per branch; a return stack handles function returns.','4 KiB instruction and data caches, with write-back and a victim buffer.','Every trap is decided in one stage, so interrupts are always precise.'],
+ct:'Cycles for a loop with an alternating branch (lower is better)',b:[['No prediction',9163],['Bimodal',7672],['gshare',4696],['Tournament',4684,1]],
+v:['74 riscv-tests programs','600 random programs, over 3 million instructions, compared step by step with a software model','17 deliberately planted bugs to test the tests'],
+l:['Machine mode only, so it cannot run Linux','About 43 MHz and 7,240 LUTs after place and route on a small Lattice FPGA'],k:'SystemVerilog, C++, RISC-V assembly'},
+{id:'mesi',repo:'mesi-multicore',g:'soc',s:'MESI multicore',t:'MESI cache-coherent multicore',one:'Two to four RISC-V cores with private caches that always agree on what memory contains.',n:'34%',nl:'fewer bus transactions on private data than with the simpler MSI protocol',
+why:'Give each core its own cache and one can go on reading a value another has already changed. Locks, queues and shared counters then break.',
+how:['Caches snoop a shared bus and pass modified lines directly to each other.','A cache re-decides its request every cycle until the bus accepts it, which removes most race conditions.','Store buffers give the same memory ordering as x86 (total store order).','Atomic operations support locks and shared counters.'],
+ct:'Cycles for two cores counting in one cache line (lower is better)',b:[['MSI through memory',344539],['This design',39216,1],['This design, padded data',34395,1]],
+v:['660 random programs checked at every access','Formal proof that a writable line has no other copy','9 memory-ordering tests, 2,400 runs each','16 of 16 planted bugs caught'],
+l:['The proof that reads return the newest value covers the first 22 cycles, not all time','One bus transaction at a time; tested up to four cores'],k:'SystemVerilog, formal verification, C++'},
+{id:'sdram',repo:'sdram-reorder-controller',g:'soc',s:'SDRAM controller',t:'Reordering SDRAM controller',one:'Changes the order of memory requests so the chip spends its time moving data, not waiting.',n:'91%',nl:'of cycles carry data on mixed traffic, against 57% in order',
+why:'External memory can deliver data every cycle, but opening and closing rows leaves a simple controller idle about half the time.',
+how:['Up to 16 queued requests; those hitting an already open row go first.','One bank prepares while another delivers.','Writes are collected and sent in batches.','An age limit stops any request from starving.'],
+ct:'Share of cycles carrying data, mixed traffic',b:[['In order',57,0,'57%'],['Reordering',91,1,'91%']],
+v:['Over 2.5 million requests in 12 configurations','Memory timing rules formally proved for all four schedulers','17 of 17 planted bugs caught'],
+l:['Drives older SDR SDRAM, not DDR','Reaches 57 to 59 MHz on the target FPGA, below the 133 MHz memory timing used in the chart'],k:'SystemVerilog, formal verification, C++'},
+{id:'noc',repo:'priority-noc',g:'soc',s:'Network-on-chip',t:'Priority network-on-chip',one:'A 4 × 4 mesh of routers that delivers urgent messages quickly even when every link is jammed.',n:'27 cycles',nl:'worst urgent latency seen under overload, against 443 in the simplest design',
+why:'A single bus chokes with 16 blocks. A network scales, but urgent commands get stuck behind bulk traffic.',
+how:['Four virtual channels per port keep traffic classes apart.','Credits guarantee that no data is ever dropped.','Aging and token buckets stop urgent traffic from starving the rest.','Adaptive routing carries 27% more on uneven traffic.'],
+ct:'Worst urgent latency under overload, in cycles (lower is better)',b:[['Single queue',443],['Four lanes, no priority',123],['Four lanes with priority',27,1]],
+v:['Routing checked for deadlock over all 4,096 position and destination pairs','Formal proof of the arbiter and credits','About 679,000 packets checked','Gate-level run with identical statistics'],
+l:['27 cycles is the worst case observed, not a proven bound','The simpler design reaches a faster clock'],k:'Verilog, C++, Python, formal verification'},
+{id:'arbiter',repo:'latency-aware-ahb-arbiter',g:'soc',s:'Bus arbiter',t:'Latency-aware bus arbiter',one:'Shares an AHB-Lite bus according to who is closest to missing a deadline.',n:'0%',nl:'late display transfers when the display becomes critical, against 58% with fixed priority',
+why:'Fixed priority can lock out lower-ranked blocks. Taking turns makes urgent requests wait behind work that is not.',
+how:['Every request is scored each cycle by its remaining slack.','Budgets switch instantly with the system mode.','Quotas contain a block that floods the bus.','Urgent requests can cut into long bursts without the other side noticing.'],
+ct:'Late display transfers when the display becomes critical (lower is better)',b:[['Fixed priority with burst breaking',100,0,'100%'],['Fixed priority',58,0,'58%'],['Round robin',12.4,0,'12.4%'],['This design',0,1,'0%']],
+v:['54 directed checks','115,332 random transfers in each of five configurations','Formal proof that no request waits forever','13 planted bugs'],
+l:['In steady normal load, fixed priority with burst breaking does better','About 48% more LUTs than round robin'],k:'Verilog, SystemVerilog, formal verification'},
+{id:'interrupt',repo:'riscv-irq-assist',g:'soc',s:'Interrupt assist',t:'Interrupt assist unit',one:'Hardware that gets a small RISC-V core into its interrupt handler far sooner.',n:'8×',nl:'quicker reaction on average: 27 cycles instead of 219',
+why:'Before a handler can start, software must save registers, find the source and look up the right function.',
+how:['The next handler’s address is ready before the core asks.','A second register bank makes saving registers unnecessary.','Queued handlers chain directly from one to the next.','An optional fixed-latency mode removes jitter completely.'],
+ct:'Average cycles from event to first action (lower is better)',b:[['Software wrapper',219],['Hand-written assembly',54.4],['Assist unit',26.8,1]],
+v:['32 unit checks','Register integrity under random interrupts','12 planted bugs'],
+l:['Without fixed-latency mode, jitter stays at 39 cycles','Adds 912 LUTs beside a 2,056-LUT core'],k:'Verilog, C, RISC-V assembly, PicoRV32'},
+{id:'offload',repo:'peripheral-offload-engine',g:'soc',s:'Offload engine',t:'Peripheral offload engine',one:'A tiny processor that runs peripheral chores from a list, so the CPU does not have to.',n:'94.5%',nl:'less CPU time to read a sensor sample than with polling',
+why:'Microcontrollers waste time on repeated steps such as reading a sensor every millisecond, with waiting in between.',
+how:['15 commands cover moving data, waiting, looping and deciding.','It can wake the CPU only when a reading crosses a limit.','It reacts to hardware events without using the bus.','Errors stop the engine and are reported with a code.'],
+ct:'CPU cycles per sensor sample (lower is better)',b:[['Interrupt per word',2055],['Polling',1126],['Offload engine',62,1]],
+v:['400 random command lists compared with a second model','Full system runs with real firmware','14 planted bugs'],
+l:['1,695 LUTs is large next to the small CPU used here'],k:'Verilog, C, PicoRV32, SPI'},
+{id:'npu',repo:'imc-npu',g:'imc',s:'Neural accelerator',t:'Neural network accelerator and compiler',one:'A chip design that runs neural networks inside memory arrays, with the compiler that programs it.',n:'92.0%',nl:'accuracy on 10,000 Fashion-MNIST test pictures',
+why:'Fetching weights from memory often costs more than the arithmetic. Here the weights stay put and the memory does the adding.',
+how:['One to eight compute tiles, each multiplying 128 inputs by 16 outputs.','The compiler cuts networks into blocks and places each where it finishes first.','Each instruction carries its own waiting conditions, so units run in parallel safely.'],
+ct:'Clock cycles per picture (lower is better)',b:[['1 tile',88524],['2 tiles',47196],['4 tiles',27032,1],['8 tiles',20433,1]],
+v:['80 random networks matched the reference exactly in hardware simulation','60 more in shuffled execution order'],
+l:['The arrays are functional models, not circuits','The converters use about three quarters of the estimated on-chip energy'],k:'SystemVerilog, Python, Verilator, Yosys'},
+{id:'repair',repo:'self-repairing-imc',g:'imc',s:'Self-repairing array',t:'Self-repairing memory array',one:'A multiplying memory that notices wrong results, corrects them and replaces its own worn-out columns.',n:'0 of 240',nl:'results wrong after five column failures, against 231 without protection',
+why:'Ordinary memory error correction does not survive addition, so it cannot protect a memory that computes.',
+how:['A Reed-Solomon code modulo 67 finds and corrects any single wrong column.','Steps the code cannot fix are retried.','Self-test moves failed rows and columns to spares.'],
+ct:'Wrong results out of 240 multiplications (lower is better)',b:[['Unprotected',231],['Code only (all flagged)',180],['Code and self-repair',0,1]],
+v:['156 tests','All 47,905 triples checked, so any two wrong columns are always noticed','200,000 random double errors'],
+l:['Needs 43% more memory cells','Fault rates are assumptions, not measurements'],k:'SystemVerilog, Python, Verilator, Yosys'},
+{id:'sparse',repo:'sparse-imc',g:'imc',s:'Sparse engine',t:'Sparse-aware in-memory engine',one:'Multiplies inside memory and spends almost nothing on zeros.',n:'3.7×',nl:'fewer clock cycles per image, with identical results',
+why:'Most weights in a pruned network are zero, yet a plain array still reads every row and converts every column.',
+how:['Useful rows are packed together and the rest skipped.','Columns without weights are not converted.','Converters stop early when few rows are active.','Idle circuits go to sleep and wake ahead of time.'],
+ct:'Clock cycles per image (lower is better)',b:[['Dense schedule',1930],['Sparse engine',526,1]],
+v:['All 16 on and off combinations matched to a model, including eight activity counters','Accuracy stays at 97.8% on digit recognition'],
+l:['The 5.2× energy saving is an estimate from published and assumed values','The memory array is an ideal model'],k:'SystemVerilog, Python, Verilator'},
+{id:'flex',repo:'flex-imc-array',g:'imc',s:'Reconfigurable array',t:'Reconfigurable arithmetic and Boolean array',one:'A memory in which every column is a tiny processor that switches between logic and arithmetic for free.',n:'0 cycles',nl:'to switch between logic and arithmetic',
+why:'Ciphers and searches alternate between logic and addition, but many in-memory designs handle only one of them.',
+how:['Reading two rows at once gives AND and NOR on the wires.','A small circuit under each column turns those into any logic function or one step of an addition.','64 columns work in parallel, with per-column conditions instead of branches.'],
+ct:'Array energy saved or lost against reading data out (above 1× saves)',b:[['8-bit XOR, add, subtract',1.62,1,'1.6× less'],['Break-even',1,0,'1×'],['8-bit multiply',.22,0,'4.5× more']],
+v:['40 random programs checked bit by bit','All 4-bit operand pairs','ChaCha20 step checked against RFC 8439','Read timing simulated in SPICE for 45 conditions'],
+l:['Multiplication costs more energy in place than outside','Energy figures come from a published 28 nm design'],k:'SystemVerilog, Python, SPICE, SkyWater 130 nm'},
+{id:'sensing',repo:'adaptive-sense-imc',g:'imc',s:'Adaptive sensing',t:'Adaptive-sensing memory macro',one:'Keeps in-memory additions correct as temperature, voltage and manufacturing change the transistors.',n:'0.18%',nl:'of counts read wrong, against 62% with one factory calibration',
+why:'The current of one memory cell varies about sevenfold between conditions, so the same voltage can mean 9 on one chip and 5 on another.',
+how:['Spare columns with known contents show what each count looks like right now.','The controller tunes pulse width, reference levels and each column.','Quick drift checks trigger recalibration automatically, for 0.26% overhead.'],
+ct:'Counts read wrong, average of 45 conditions (lower is better)',b:[['Fixed levels',76,0,'76%'],['Calibrated once',62,0,'62%'],['Adaptive',.18,1,'0.18%']],
+v:['101 tests','Hardware and Python model agree exactly with noise off','Cell currents from SPICE with SkyWater 130 nm models'],
+l:['No layout; comparators and converters are assumed models','Below about 5 mV comparator offset, column trimming does more harm than good'],k:'SystemVerilog, Python, ngspice, SkyWater 130 nm'},
+{id:'mac',repo:'adaptive-precision-mac',g:'pow',s:'Adaptive MAC',t:'Adaptive-precision multiplier',one:'Does slightly inexact arithmetic to save energy, and never on work marked critical.',n:'22–26%',nl:'less energy per operation in the cheapest mode',
+why:'A blurred image tolerates tiny errors and a motor controller does not, yet an ordinary multiplier spends the same on both.',
+how:['Low-value columns of the multiplier switch off at three levels.','Software marks critical work and sets error budgets.','Hardware samples its own error and picks the cheapest level within budget.'],
+ct:'Image quality after a blur, compared with the exact filter (higher is better)',b:[['Level 1',90.5,0,'90.5 dB'],['Level 2',79.4,0,'79.4 dB'],['Level 3, cheapest',65.7,1,'65.7 dB']],
+v:['11 automated checks','Power estimated at gate level with SkyWater 130 nm cells'],
+l:['A realistic mix of tasks saved 5.7%','The budget covers average error, not the worst case'],k:'Verilog, Yosys, OpenSTA, Icarus Verilog'},
+{id:'clockgate',repo:'learning-clock-gating',g:'pow',s:'Clock gating',t:'Learning clock-gating controller',one:'Switches off the clock of idle hardware and learns when to do it.',n:'8–18%',nl:'less power than a fixed timeout on regular or changing traffic',
+why:'A clock burns power even when nothing happens, but stopping it costs wake-up time. Every stop is a bet on how long the idle period will last.',
+how:['A predictor learns patterns of short and long idle periods.','Once confident, it wakes the unit just before the next request.','Operand isolation keeps idle logic from switching.'],
+ct:'Power saved against a 12-cycle timeout',b:[['Regular traffic',18,1,'18%'],['Repeating pattern',15,1,'15%'],['Changing traffic',8,1,'8%'],['Random traffic',1,0,'1%'],['Busy traffic',0,0,'5% worse']],
+v:['12 checks covering over 300,000 operations','Gate-level power estimates with SkyWater 130 nm cells'],
+l:['On busy traffic it uses 5% more power','Traffic is synthetic and estimates are before layout'],k:'Verilog, Yosys, OpenSTA'},
+{id:'sentinel',repo:'runtime-anomaly-sentinel',g:'pow',s:'Anomaly sentinel',t:'Runtime anomaly sentinel',one:'A processor core that checks its own work and freezes before a wrong result reaches memory.',n:'99.5%',nl:'of permanent faults that had an effect stopped in time',
+why:'The worst chip failure is a wrong number that looks right. Running two copies of the core catches it, at more than twice the size.',
+how:['Remainder checks verify arithmetic with very small circuits.','Parity guards the registers; a second program counter guards the flow.','Every store waits one cycle until it has been checked.','Canary flip-flops warn before timing fails.'],
+ct:'Extra chip area (lower is better)',b:[['Dual-core lockstep',138,0,'+138%'],['Sentinel',105,1,'+105%']],
+v:['9,392 injected permanent faults per program at gate level','200 random programs compared with a model'],
+l:['Still doubles the area of this very small core','A stuck write-enable at the last gate goes unnoticed'],k:'Verilog, SystemVerilog, Python, SkyWater 130 nm'},
+{id:'aes',repo:'masked-aes-core',g:'pow',s:'Masked AES',t:'Masked AES encryption core',one:'Encrypts without its power use giving away the key, and ships with the tools that try to break it.',n:'0 of 16',nl:'key bytes recovered after 131,072 traces; the unprotected core lost all 16',
+why:'AES is mathematically strong, but the current a chip draws while encrypting can reveal the key byte by byte.',
+how:['Every secret is split into random shares that never meet on a wire.','Registers stop glitches from recombining them.','A tower-field S-box keeps the protected part small.','Fresh randomness comes from Trivium generators.'],
+ct:'First-order leakage score (above 4.5 counts as a leak)',b:[['Unprotected',194],['2 shares',3.2,1],['3 shares',3.3,1]],
+v:['Glitch-accurate power simulation on synthesized gates','Up to 524,288 traces per test','A real key-recovery attack and a per-wire leak check'],
+l:['Leak tests are simulations, not measurements on a chip','Two shares stop first-order attacks only','2.26 times the area'],k:'Verilog, C++, Python'},
+{id:'rtos',repo:'cortex-m-rtos',g:'fw',s:'RTOS',t:'Small real-time operating system',one:'A Cortex-M kernel with a tool that calculates each task’s worst-case delay in advance.',n:'7.1 ms',nl:'wait for an urgent task with priority inheritance, against 27.2 ms without',
+why:'Real-time does not mean fast. It means finishing before the deadline every time, and being able to show why.',
+how:['The next task is found in constant time, however many there are.','Priority inheritance follows chains of waiting tasks and refuses deadlocks.','The memory protection unit catches stack overflows and stops only that task.'],
+ct:'Control task on a 5 ms deadline: calculated and measured',b:[['Deadline',5,0,'5 ms'],['Calculated worst case',1.75,1,'1.75 ms'],['Slowest of 955 runs',1.3,1,'1.30 ms']],
+v:['3.2 million random kernel calls','Runs on emulated Cortex-M3 and Cortex-M4F at 83% load','Nine planted mistakes: eight caught, one turned out harmless'],
+l:['Not yet run on a real board','The emulator counts instructions, not clock cycles'],k:'C, Arm assembly, QEMU, Python'},
+{id:'foc',repo:'sensorless-foc',g:'fw',s:'Motor control',t:'Sensorless motor controller',one:'Runs a brushless motor smoothly without a position sensor on its shaft.',n:'600 of 600',nl:'simulated starts reached speed on the first try',
+why:'To push a motor efficiently you must know where the rotor is. Position sensors cost money, need cables and can fail.',
+how:['An observer works out the rotor angle from voltage and current.','It measures winding resistance at start and tracks it as the motor heats up.','Field-oriented control runs 20,000 times a second.','Protection covers overcurrent, blocked rotor, dead sensor and voltage rise when braking.'],
+ct:'Instructions per control step on an emulated Cortex-M4F',b:[['Clock cycles available',5000],['Most used',1011,1]],
+v:['Three simulated motor types','Average angle error of 0.5° or less with exact motor data, from 8% speed up','13 of 14 planted faults noticed'],
+l:['Has never driven a real motor','One motor type is lost at 8% speed if its data is entered 15% too high'],k:'C, STM32, QEMU'},
+{id:'flash',repo:'powercut-flash-fs',g:'fw',s:'Flash file system',t:'Power-cut-safe file system',one:'Stores files on a cheap flash chip and survives losing power in the middle of any write.',n:'47,443',nl:'simulated power cuts, all recovered',
+why:'Small devices get unplugged at any moment. A half-finished write can lose data or stop them from starting again.',
+how:['Data in use is never overwritten; one final page switches to the new state.','Several changes can be committed together, or not at all.','Half-written bits are settled at start-up, so a decision never flips later.','Wear is spread across all sectors.'],
+ct:'Simulated power cuts recovered',b:[['During ordinary changes',30084,1],['Inside transactions',17359,1]],
+v:['Power cut at every single flash operation','60 kill-and-restart cycles on an emulated Cortex-M3','20,000 rewrites on a full chip without error'],
+l:['Not yet run with a real flash chip','Checksums find damage but cannot repair it'],k:'C, QEMU, Cortex-M'},
+{id:'ota',repo:'secure-ota-node',g:'fw',s:'Secure updates',t:'Secure firmware updates',one:'Lets a microcontroller replace its own firmware without ever being bricked or fooled.',n:'1.1 KB',nl:'sent for a small change, instead of 16.3 KB',
+why:'Updates in the field can lose power halfway, contain a bug that stops the device, or come from an attacker.',
+how:['Ed25519 signatures are checked before installing and at every start.','A journal in flash lets any interrupted step be repeated.','New firmware is on trial and rolls back unless it confirms itself.','Old versions with known holes are refused.'],
+ct:'Data sent per update (lower is better)',b:[['Full update',16.3,0,'16.3 KB'],['Delta, small change',1.1,1,'1.1 KB'],['Delta, new function',2,1,'2.0 KB']],
+v:['Power cut at every flash write of an update','3,000 random runs with up to 12 cuts each','Full update cycle on an emulated Cortex-M3'],
+l:['The STM32 flash driver has not run on a real board','Updates are signed but not encrypted'],k:'C, Python, Monocypher, STM32F411, QEMU'},
+{id:'edge',repo:'edge-anomaly-node',g:'fw',s:'Vibration node',t:'Edge anomaly node',one:'Watches a machine’s vibration and speaks up only when something is wrong.',n:'98%',nl:'of shocks and vibration faults found in synthetic data',
+why:'Streaming every sample to a server costs bandwidth and power, and makes the alarm depend on the network.',
+how:['An ESP32 judges the signal on the spot, 100 times a second.','The detector keeps suspicious samples out of its idea of normal.','A stuck or disconnected sensor raises its own alarm.','Events wait in a queue while the network is down.'],
+ct:'Vibration faults found, out of 190',b:[['Fixed threshold',25],['Plain z-score',143],['This node',186,1]],
+v:['Thresholds tuned on 20 recordings, results measured on 40 others','One false alarm in 6.7 hours'],
+l:['Tested on synthetic data, not a real machine','Firmware compiles but has not run on a board'],k:'C, C++, ESP32, MPU-6050, MQTT'},
+{id:'fault',repo:'fault-tolerant-node',g:'fw',s:'Fault-tolerant node',t:'Fault-tolerant heater node',one:'Keeps a heated box at 40 °C and stays safe when its own parts fail.',n:'45.4 °C',nl:'hottest result over 31 single faults; a plain thermostat reached 80 °C',
+why:'If an ordinary thermostat’s sensor falls off, it reads cold and the heater runs for ever.',
+how:['Three different sensors vote, so one can be wrong.','Two relays in series, in case one welds shut.','Four operating modes give up abilities step by step.','Reports switch from Wi-Fi to a serial link when needed.'],
+ct:'Hottest temperature reached (the limit is 50 °C)',b:[['Plain thermostat',80,0,'80 °C'],['This node, single fault',45.4,1,'45.4 °C']],
+v:['434 simulated runs of single faults','243 pairs of sensor faults'],
+l:['15 of the 243 fault pairs exceed 50 °C unless a separate 48 °C cut-off switch is fitted','A learning project, not a certified safety device'],k:'C, C++, ESP32, MQTT'}
+];
+const $=i=>document.getElementById(i),D='https://drive.google.com/file/d/';
+const span={soc:['w3','w3','','','','w3','w3'],imc:['w6','w3','w3','w3','w3'],pow:['w3','w3','w3','w3'],fw:['w3','w3','','','','w6']};
+const by=g=>P.filter(p=>p.g===g);
+$('plan').innerHTML=['soc','imc','fw','pow'].map(g=>`<div class="reg ${g}" style="--c:var(--${g})"><h3>${G[g][0]}</h3>${by(g).map((p,i)=>`<a class="${span[g][i]}" href="#${p.id}">${p.s}</a>`).join('')}</div>`).join('');
+$('list').innerHTML=Object.keys(G).map(g=>`<section class="g" style="--c:var(--${g})"><h3>${G[g][0]}</h3><p>${G[g][1]}</p>${by(g).map(p=>`<a class="row" href="#${p.id}"><b>${p.t}</b><span>${p.one}</span><span><span class="n">${p.n}</span><small>${p.nl}</small></span></a>`).join('')}</section>`).join('');
+$('nptel').innerHTML=[['73%','VLSI Design Flow: RTL to GDS','IIIT Delhi, Jul–Oct 2026','1T4DpOUkrT16gnA0LOaxdukx1grbCB307'],['71%','Computer System Optimizations for ML','IISc Bangalore, Jul–Oct 2026','1FYY7nJrDVjpiQvh2NrzFhq3B3BQhU2NT'],['71%','Programming, Data Structures and Algorithms Using Python','IIT Madras, Jan–Mar 2021'],['61%','Problem Solving Through Programming in C','IIT Kharagpur, Jul–Oct 2018']].map(c=>`<div><span class="n">${c[0]}</span><b>${c[1]}</b><small>${c[2]}</small>${c[3]?`<br><a href="${D+c[3]}/view">View certificate</a>`:''}</div>`).join('');
+$('train').innerHTML=[
+['Fundamentals of IoT and Data Science, online internship','IEEE Bangalore Section and Entuple Technologies, Aug–Oct 2020',D+'1HW9Zit_TnTA4S8bVpoV6FFzSMZAQq_I7/view'],
+['Python Classes and Inheritance','University of Michigan on Coursera, Nov 2020','https://coursera.org/verify/RWHQ8W4EURGG'],
+['Python for Data Science','IBM badge, Aug 2020',D+'1YFH0rYy8bq-6JE3ct_79UIN3g7UPPuGc/view'],
+['Web Development using PHP and MySQL','Skyfi Labs, Jul–Aug 2020',D+'1L39dPZZ3-PnG_zvBZCw7lncmOjn0MnfP/view'],
+['Software Engineering Virtual Experience','InsideSherpa, Jun 2020',D+'1H2DHoVfaRpAAh_EJsVl_NiasWcKKW0C5/view'],
+['Planetary Geosciences: the Moon and Mars','Indian Institute of Remote Sensing (IIRS), Jun 2020',D+'1893jWRJgfNXM_wFpTC0YZAaVfQZxOK3u/view'],
+['Python for Data Science, skill enhancement programme','Forsk Coding School, Apr 2020',D+'1jaX2uTwDXZ2NlLzvMT9OI04feETJR9_Z/view'],
+['Code Like Corporate, with an employee records website as project','ZESTECH Global and SJCIT, Jan 2020'],
+['Diploma in Computer Programming, first class','Shree Infotech, May–Nov 2017']].map(c=>`<div><b>${c[0]}</b><small>${c[1]}</small>${c[2]?`<a href="${c[2]}">View certificate</a>`:''}</div>`).join('');
+$('ev').innerHTML=['Startup planning, legal and ethical steps, SJCIT, Mar 2021','National Innovation and Startup Policy, SJCIT, Nov 2020','My Story motivational session, SJCIT, Nov 2020','Entrepreneurship and innovation workshop, SJCIT, Nov 2020','Raspberry Pi and its Applications, Vemana IT, Oct 2020','Hands-on Internet of Things and its protocols, SJCIT, Aug 2020','International webinar on blockchain technology, SJCIT, Aug 2020','Embedded System and IoT, City Engineering College, Jul 2020','Startup quiz, SJCIT, Jun 2020','CODE\\WIN 1.0 programming challenge, IEEE KSIT, May 2020','ISSS Community Chip, 2019–20','Line follower event, Techtronics, May 2019','National-level C programming competition, Aahvaan, May 2018'].map(x=>`<li>${x}</li>`).join('');
+const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+function show(p){const i=P.indexOf(p),a=P[(i+21)%22],z=P[(i+1)%22],m=Math.max(...p.b.map(x=>x[1]));
+$('detail').style.setProperty('--c',`var(--${p.g})`);
+$('detail').innerHTML=`<header class="top band"><div class="in"><div><a class="back" href="#projects">All projects</a><h1 tabindex="-1">${p.t}</h1><p>${p.one}</p><a class="code" href="https://github.com/tejas-gkt/${p.repo}">View code on GitHub</a></div><div><div class="n">${p.n}</div><p>${p.nl}</p></div></div></header>
+<div class="band"><div class="in"><div class="cols"><section><h2>The problem</h2><p>${p.why}</p></section><section><h2>How it works</h2>${ul(p.how)}</section>
+<section><h2>Result</h2><p>${p.ct}</p>${p.b.map(x=>`<div class="bar"><div><span>${x[0]}</span><b>${x[3]||x[1].toLocaleString('en')}</b></div><i class="${x[2]?'hi':''}" style="width:${Math.max(x[1]/m*100,.6)}%"></i></div>`).join('')}</section>
+<section><h2>How it was tested</h2>${ul(p.v)}<h2 style="margin-top:28px">Limits</h2>${ul(p.l)}</section></div>
+<p style="margin-top:36px"><b>Built with</b> ${p.k}</p>
+<nav class="pn" aria-label="Projects"><a href="#${a.id}">Previous: ${a.s}</a><a href="#${z.id}">Next: ${z.s}</a></nav></div></div>`}
+function route(first){const h=location.hash.slice(1),p=P.find(x=>x.id===h);$('home').hidden=!!p;$('detail').hidden=!p;
+document.title=p?p.t+' · Tejas G K':'Tejas G K';
+if(p){show(p);scrollTo(0,0);if(first!==true)$('detail').querySelector('h1').focus({preventScroll:true})}else if(h&&$(h))$(h).scrollIntoView()}
+addEventListener('hashchange',route);route(true);
+}
+</script></body></html>
